@@ -1,0 +1,11 @@
+entity\User.class
+servlet\DetailServlet.class
+utils\DBConnect.class
+entity\Share.class
+servlet\HomeServlet.class
+dao\UserDAO.class
+entity\Video.class
+servlet\RegisterServlet.class
+dao\VideoDAO.class
+entity\Favorite.class
+servlet\LoginServlet.class
